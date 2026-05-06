@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabla de combinación de celdas</title>
+</head>
+<body>
+
+  <div style="display:inline-block;">
+    <h2 style="color:blue; margin-bottom:5px;">Tabla de Facturación de Recursos Tecnológicos</h2>
+
+    <table border="1" style="width:100%;">
+      <caption style="font-weight:bold; font-size:15px;">Reporte de ventas por recursos</caption>
+
+      <thead>
+        <tr>
+          <th>Categoría</th>
+          <th>Producto</th>
+          <th>Mes 1</th>
+          <th>Mes 2</th>
+          <th>Mes 3</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td rowspan="4">Recursos</td>
+          <td colspan="4">Facturación de los últimos tres meses</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Discos Duros</td>
+          <td>23000</td>
+          <td>27200</td>
+          <td>26000</td>
+          <td>76200</td>
+        </tr>
+        <tr>
+          <td>CPU</td>
+          <td>73000</td>
+          <td>67300</td>
+          <td>51000</td>
+          <td>191300</td>
+        </tr>
+        <tr>
+          <td>Monitores</td>
+          <td>53000</td>
+          <td>72000</td>
+          <td>88000</td>
+          <td>213000</td>
+        </tr>
+        <tr>
+          <td rowspan="3">Periféricos</td>
+          <td>Teclados</td>
+          <td>12000</td>
+          <td>15000</td>
+          <td>11000</td>
+          <td>38000</td>
+        </tr>
+        <tr>
+          <td>Mouse</td>
+          <td>9000</td>
+          <td>11000</td>
+          <td>13000</td>
+          <td>33000</td>
+        </tr>
+        <tr>
+          <td>Impresoras</td>
+          <td>31000</td>
+          <td>28000</td>
+          <td>35000</td>
+          <td>94000</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="2" style="font-weight:bold;">Total General</td>
+          <td style="font-weight:bold;">201000</td>
+          <td style="font-weight:bold;">220500</td>
+          <td style="font-weight:bold;">224000</td>
+          <td style="font-weight:bold;">645500</td>
+        </tr>
+      </tfoot>
+
+    </table>
+  </div>
+
+</body>
+</html>
